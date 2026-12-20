@@ -1,7 +1,7 @@
 {
   "name": "zentrik",
-  "version": "1.4.3",
-  "description": "Bring your team's product decisions and customer evidence into ChatGPT and Codex.",
+  "version": "1.4.4",
+  "description": "Find customer requests, compare ideas and review study responses in Zentrik.",
   "author": {
     "name": "Zentrik",
     "email": "support@zentrik.ai",
@@ -22,8 +22,8 @@
   "apps": "./.app.json",
   "interface": {
     "displayName": "Zentrik",
-    "shortDescription": "Ground product work in customer evidence",
-    "longDescription": "Use customer evidence to compare product ideas, prepare a decision brief, and plan or review private Studies in your authorized Zentrik workspace.",
+    "shortDescription": "Find what customers asked for",
+    "longDescription": "Trace a request to the original conversation, compare the customers affected by each idea, or plan and review a private Study in your authorized Zentrik workspace.",
     "developerName": "Zentrik",
     "category": "Productivity",
     "capabilities": [

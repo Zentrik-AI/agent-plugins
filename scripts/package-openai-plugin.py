@@ -35,7 +35,6 @@ manifest = {
 # Preserve the published listing identity; the CLI marketplace keeps "zentrik".
 manifest['name'] = 'app-' + app_id.removeprefix('asdk_app_')
 interface = manifest['extensions']['com.openai']['interface']
-interface['shortDescription'] = 'Evidence for product decisions'
 interface['supportURL'] = 'https://zentrik.ai/contact'
 # Include the existing endpoint explicitly: legacy release ZIPs can omit it,
 # but the current portal rejects an update that would remove its MCP server.
