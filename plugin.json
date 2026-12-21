@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "zentrik",
-  "version": "1.4.4",
-  "description": "Bring your team's product decisions and customer evidence into AI agents.",
+  "version": "1.4.5",
+  "description": "Find customer requests, compare ideas and review study responses in Zentrik.",
   "author": {
     "name": "Zentrik",
     "email": "support@zentrik.ai",

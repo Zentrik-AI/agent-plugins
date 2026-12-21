@@ -1,6 +1,6 @@
 # Zentrik Agent Plugin
 
-Connect an AI agent to the product decisions, customer evidence, and product context your team keeps in [Zentrik](https://zentrik.ai).
+Ask your agent which customers reported a problem, read their original words and check whether your team already has a proposal in [Zentrik](https://zentrik.ai).
 
 The repository root follows the [Agent Plugins](https://agent-plugins.org/) v1 format and bundles the production Zentrik Streamable HTTP MCP server with four reusable workflows:
 
