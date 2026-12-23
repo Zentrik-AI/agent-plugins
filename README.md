@@ -6,7 +6,7 @@ The repository root follows the [Agent Plugins](https://agent-plugins.org/) v1 f
 
 - `brief-product-work`: ground planning, scoping, building, and review in the workspace's existing evidence.
 - `set-up-product-workspace`: inspect a workspace and apply only an approved, bounded setup delta.
-- `import-product-evidence`: capture supplied calls, tickets, reviews, feedback, or research with an approval step before writes.
+- `import-product-evidence`: capture supplied calls, tickets, reviews, feedback, or research with an approval step before writes, or draft ideas and insights from a call for the user to review.
 - `manage-product-study`: plan, refine, and review a private Study through evidence-grounded draft findings.
 
 The plugin contains no credentials and no local executable code. The MCP server authenticates through Zentrik OAuth, binds each connection to one selected workspace, and enforces the connected user's role and granted scopes.

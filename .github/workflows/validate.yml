@@ -44,7 +44,7 @@ jobs:
           const manifest = readJson('plugin.json');
           if (manifest.$schema !== 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json') fail('plugin schema');
           if (manifest.name !== 'zentrik') fail('plugin name');
-          if (manifest.version !== '1.4.5') fail('plugin version');
+          if (manifest.version !== '1.5.0') fail('plugin version');
           if (Object.keys(manifest).some((key) => !['$schema', 'name', 'version', 'description', 'author', 'homepage', 'repository', 'license', 'keywords', 'extensions'].includes(key))) fail('plugin fields');
           if (!manifest.extensions?.['com.openai'] || typeof manifest.extensions['com.openai'] !== 'object') fail('OpenAI extension namespace');
           pass('plugin manifest');
