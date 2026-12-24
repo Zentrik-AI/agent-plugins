@@ -17,7 +17,10 @@ Set up a workspace the team can keep using to find recurring customer needs, pri
    - canonical product facts, capabilities, and personas -> product model
    - authorized originals -> existing source or a supported source collection
    - customer, user, and market observations -> Signals
-   - evidence-backed learning and current work -> Insight, Opportunity, Idea, or Initiative
+   - a finding supported by evidence -> Insight
+   - a customer need in the customer's terms -> Opportunity
+   - a proposed way to meet that need -> Idea
+   - approved work the team is preparing to deliver -> Initiative
 4. Propose the smallest useful delta. Preserve existing IDs, relationships, vocabulary, and customer edits. Create no Context units, standalone documents, or Skills by default during initial setup.
    - Add a unit when a real product task exposes a recurring gap in product, market, or business knowledge. It may explain a relationship or consequence across existing records.
    - Add a Skill only for a reviewed recurring procedure the customer team owns. Check an import's paths, links, exclusions and proposed record mapping before applying it.
