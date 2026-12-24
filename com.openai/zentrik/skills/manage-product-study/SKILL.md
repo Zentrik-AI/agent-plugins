@@ -20,7 +20,7 @@ Do not create a new Study when the user is asking about an existing one. Resolve
 
 ## Plan a Study
 
-1. Read the Idea or Initiative the Study will inform. Name the question the team needs to answer and what remains unknown. Include any options the team is weighing.
+1. Read the Idea or Initiative the Study will inform. Name the question or assumption to test, such as whether customers can finish the task without their current workaround. Include any options the team is weighing.
 2. Check existing Studies linked to that record. Reuse or refine a relevant draft instead of creating a duplicate.
 3. Shape the smallest useful plan: who the team needs to learn from, what it needs to learn, the moderation mode, and activities that can answer the learning need. Preserve the user's requested method when it is workable.
 4. Show the proposed title, linked record, learning need, audience, method, and activity outline before writing. If the user explicitly asked to create that clearly scoped draft, the request is already approval; otherwise ask for approval immediately before the create call.
