@@ -121,6 +121,7 @@ jobs:
               }}, 'Preserve the existing reviewed endpoint without overriding its configured authentication'
               with open('com.openai/zentrik/.codex-plugin/plugin.json') as source:
                   adapter = json.load(source)
+              assert 'screenshots' not in manifest['extensions']['com.openai']['interface'], 'Directory rejects screenshots'
               assert manifest['description'] == adapter['description']
               for field in ('shortDescription', 'longDescription'):
                   assert manifest['extensions']['com.openai']['interface'][field] == adapter['interface'][field]

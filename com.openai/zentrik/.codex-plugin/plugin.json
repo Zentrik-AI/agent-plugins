@@ -41,7 +41,6 @@
     ],
     "brandColor": "#00A3E0",
     "composerIcon": "./assets/icon.png",
-    "logo": "./assets/logo.png",
-    "screenshots": []
+    "logo": "./assets/logo.png"
   }
 }
